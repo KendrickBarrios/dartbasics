@@ -1,3 +1,3 @@
-int calculate() {
-  return 6 * 7;
-}
+export 'src/model/search_results.dart';
+export 'src/model/summary.dart';
+export 'src/model/article.dart';

@@ -18,7 +18,8 @@
       "dependencies": [
         "command_runner",
         "http",
-        "path"
+        "path",
+        "wikipedia"
       ],
       "devDependencies": [
         "lints",
